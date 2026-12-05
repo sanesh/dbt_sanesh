@@ -1,0 +1,12 @@
+seeds:
+
+
+  - name: sanesh
+    description: 'seed table'
+    config:
+      column_types:
+        ID: number(25,0)
+        NAME: varchar(250)
+        COUNTRY: varchar(250)
+        PINCODE: varchar(250)
+        COL1: varchar(100)

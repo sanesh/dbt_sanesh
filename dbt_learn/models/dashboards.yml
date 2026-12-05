@@ -1,0 +1,61 @@
+exposures:
+  - name : report_1
+    label: finance_report
+    type: dashboard
+    maturity: low 
+    url: https://www.youtube.com/
+    description: this is an external link
+    depends_on:
+      - ref('dim_listings_w_hosts') 
+      - ref('dim_hosts_cleansed')
+    owner:
+      name: sanesh_champion
+      email: sanesh_23@gmail.com
+  - name : report_2
+    label: medical_report
+    type: analysis
+    maturity: low 
+    url: https://www.youtube.com/
+    description: this is an external link
+    depends_on:
+      - ref('dim_listings_w_hosts') 
+      - ref('dim_hosts_cleansed')
+    owner:
+      name: sanesh_champion
+      email: sanesh_23@gmail.com
+  - name : report_3
+    label: hr_report
+    type: notebook
+    maturity: low 
+    url: https://www.youtube.com/
+    description: this is an external link
+    depends_on:
+      - ref('dim_listings_w_hosts') 
+      - ref('dim_hosts_cleansed')
+    owner:
+      name: sanesh_champion
+      email: sanesh_23@gmail.com
+  - name : report_4
+    label: sales_report
+    type: ml
+    maturity: low 
+    url: https://www.youtube.com/
+    description: this is an external link
+    depends_on:
+      - ref('dim_listings_w_hosts') 
+      - ref('dim_hosts_cleansed')
+    owner:
+      name: sanesh_champion
+      email: sanesh_23@gmail.com
+  - name : report_5
+    label: database_report
+    type: application
+    maturity: low 
+    url: https://www.youtube.com/
+    description: this is an external link
+    depends_on:
+      - ref('dim_listings_w_hosts') 
+      - ref('dim_hosts_cleansed')
+    owner:
+      name: sanesh_champion
+      email: sanesh_23@gmail.com

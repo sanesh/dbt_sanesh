@@ -1,0 +1,40 @@
+models:
+
+
+
+  - name: dim_hosts_cleansed
+    description: "{{doc('host_id_description')}}"
+    data_tests:
+      - minimum_row_count:
+          arguments:
+            min_row_count: 100
+    columns: 
+      - name: host_id
+        description: "{{doc('host_id_description')}}"
+        data_tests:
+          - unique
+          - not_null
+          - dbt_utils.not_null_proportion:
+              arguments:
+                at_least: 0.95
+          - relationships: 
+              arguments:
+                to: ref('src_hosts')
+                field: host_id 
+        
+      - name: host_name
+      - name: is_superhost
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [t,f]
+                quote: false
+      
+
+
+  - name: dim_listings_cleansed
+    description: this is a cleansed listing table
+    columns: 
+      - name: listing_id
+        data_tests:
+          - positive_values
